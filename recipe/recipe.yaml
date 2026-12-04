@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: zest.releaser
-  version: "9.9.1"
+  version: "9.10.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/zest_releaser-${{ version }}.tar.gz
-  sha256: 803282b081a6fe3d6dd6afb43db09477b3e3a86aa44a9e838481f3bb2b513034
+  sha256: 170c2fb95a3aaf79f1e504aa44308f7f85e3b713128dbf759bd695fca6fcaf2e
 
 build:
   number: 0
